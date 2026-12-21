@@ -1,1 +1,7 @@
-# android-app-reverse-learning
+# Android APP 接口分析学习笔记
+
+这是一个个人授权学习项目，用于记录 Android APP 抓包、接口分析、
+Java 层代码定位和 Native 层调试的学习过程。
+
+文档中的应用名称、域名、接口地址、参数值、Token、签名和链接均已脱敏。
+项目仅用于学习和技术交流，不用于未授权的数据采集或接口调用。
